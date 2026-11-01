@@ -4,6 +4,17 @@
 
 | datetime | source | topic | link |
 |---|---|---|---|
+| 2026-10-29 10:19:53 | portal | Environmental Science (Martidou): First Club Day 30 Oct – what to bring, mandatory (8 absences if absent) | [[Messages/edu portal/DONE/Martidou Panny 2026-10-29 10-19 First Club Day 30 October\|open]] |
+| 2026-10-29 09:39:33 | mail | FIRST CLUB DAY – 30 OCTOBER 2026 (attendance mandatory, uniform or PE, ends 14:00) | [[Messages/mail/DONE/2026-10-29 FIRST CLUB DAY - 30 OCTOBER 2026\|open]] |
+| 2026-10-29 08:25:09 | mail | Message notification – First Club Day (Martidou) | [[Messages/mail/DONE/2026-10-29 Martidou Panny - portal notification\|open]] |
+| 2026-10-27 13:41:01 | portal | Mathematics (Stephanou): Ch 3.3 pp 59–60; homework Workbook p. 24 | [[Messages/edu portal/DONE/Stephanou Andreas 2026-10-27 13-41 Maths Ch 3.3 pp 59-60 homework WB p24\|open]] |
+| 2026-10-27 | portal (Useful documents) | Parents' Association (Σύνδεσμος Γονέων) letter no. 3/2026-27 – new board (in Greek) | [[Messages/edu portal/attachments/ΕΠΙΣΤΟΛΗ_03_2026-2027_27.10.2026_ΑΝΑΚΟΙΝΩΣΗ ΓΟΝΕΙΣ.pdf\|open]] |
+| 2026-10-27 | portal (Useful documents) | Letter to Parents no. 15/26–27: School Parade Wed 28 Oct 2026 (Years 5 & 6 only) | [[Messages/edu portal/attachments/15. School Parade  Wednesday 28th October 2026.pdf\|open]] |
+| 2026-10-26 13:30:19 | mail | HALLOWEEN PARTY – Fri 30 Oct, 19:30–22:30, Opus Events Venue, tickets €20 cash | [[Messages/mail/DONE/2026-10-26 HALLOWEEN PARTY\|open]] |
+| 2026-10-26 12:11:17 | portal | Mathematics (Stephanou): Ch 3.2 pp 57–58; homework Workbook p. 23 | [[Messages/edu portal/DONE/Stephanou Andreas 2026-10-26 12-11 Maths Ch 3.2 pp 57-58 homework WB p23\|open]] |
+| 2026-10-26 10:21:54 | mail | School uniform Shop times (Wednesdays 14:00–17:00 in Nov–Dec; closed 28 Oct) | [[Messages/mail/DONE/2026-10-26 School uniform Shop times\|open]] |
+| 2026-10-25 14:49:39 | mail | REMINDER – Blood Donation Drive & Bone Marrow Registry – 10 November 2026 | [[Messages/mail/DONE/2026-10-25 REMINDER - BLOOD DONATION DRIVE & BONE MARROW REGISTRY - 10 NOVEMBER 2026\|open]] |
+| 2026-10-25 14:11:33 | mail | A Semester Exam Timetable December 2026 (Lower School): 8 Dec Greek/GFL, 11 Dec English, 15 Dec Science, 18 Dec Maths | [[Messages/mail/DONE/2026-10-25 A Semester Exam Timetable December 2026\|open]] |
 | 2026-10-24 | portal (Useful documents) | INVITATION – celebration of 28 October 1940 anniversary (Tuesday 27 Oct 2026, 11:15) | [[Messages/edu portal/attachments/INVITATION 28 October Celebration.pdf\|open]] |
 | 2026-10-24 17:45:49 | portal | English Literature (Mavrada): test Friday 13 November – syllabus, revision, presentations | [[Messages/edu portal/DONE/Mavrada Sophia 2026-10-24 17-45 Literature Test 13 November\|open]] |
 | 2026-10-24 14:46:42 | mail | Message notification – Literature Test 13 November (Mavrada) | [[Messages/mail/DONE/2026-10-24 Mavrada Sophia - portal notification\|open]] |
