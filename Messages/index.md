@@ -1,9 +1,67 @@
 # Messages — index
 
-Все сообщения от Pascal: `mail/` (Gmail) и `edu portal/` (портал edu4schools); обработанные пользователем сообщения лежат в подпапках `DONE/`. Время: Gmail — UTC, портал — локально (UTC+3). Дедупликация при обновлении: Gmail — по `gmail_id` во frontmatter, портал — по учителю + `date` во frontmatter.
+Все сообщения от Pascal: `mail/` (Gmail) и `edu portal/` (портал edu4schools); обработанные пользователем сообщения лежат в подпапках `DONE/`. Время: Gmail — UTC, портал — локально (UTC+3 летом, UTC+2 с 25.10.2026). Дедупликация при обновлении: Gmail — по `gmail_id` во frontmatter, портал — по учителю + `date` во frontmatter.
 
 | datetime | source | topic | link |
 |---|---|---|---|
+| 2026-11-27 14:46:22 | mail | Calendar event: CHRISTMAS FAIR Sat 28 Nov (all day, main campus) | [[Messages/mail/DONE/2026-11-27 Event CHRISTMAS FAIR\|open]] |
+| 2026-11-27 09:13:03 | portal | Drama homework 27 Nov: read play p.17, draw a character | [[Messages/edu portal/DONE/Hillides Emilia 2026-11-27 09-13 Drama homework p17\|open]] |
+| 2026-11-27 08:28:01 | portal | Maths A' Semester exam syllabus (Units 1–4) + revision handout | [[Messages/edu portal/DONE/Stephanou Andreas 2026-11-27 08-28 Maths A Semester exam syllabus and revision handout\|open]] |
+| 2026-11-26 19:06:20 | portal | English Literature test papers assessed – sign and return | [[Messages/edu portal/DONE/Mavrada Sophia 2026-11-26 19-06 English Literature test papers sign and return\|open]] |
+| 2026-11-26 07:20:24 | mail | Globeducate Study Abroad 2027–28 (b): webinars 30 Nov–2 Dec, deadline 9 Jan | [[Messages/mail/DONE/2026-11-26 Globeducate Study Abroad for 2027-28 (b)\|open]] |
+| 2026-11-25 21:53:46 | portal | Greek (GFL) exam revision material: syllabus, handout, solutions (exam 8 Dec) | [[Messages/edu portal/DONE/Anastasiadou Artemis 2026-11-25 21-53 Greek exam revision material\|open]] |
+| 2026-11-25 19:54:54 | mail | Greek exam revision material (portal notification) | [[Messages/mail/DONE/2026-11-25 Anastasiadou Artemis - portal notification\|open]] |
+| 2026-11-25 12:17:21 | portal | Charity collection 26 Nov–16 Dec (food, household items, wrapped toys) | [[Messages/edu portal/DONE/Stylianou Marina 2026-11-25 12-17 Christmas charity collection 26 Nov-16 Dec\|open]] |
+| 2026-11-25 10:57:21 | portal | History homework 25 Nov (Checkpoint p41, read pp38–41) + Battle of Hastings notes | [[Messages/edu portal/DONE/Aristidou Elena 2026-11-25 10-57 History homework p41 and Battle of Hastings notes\|open]] |
+| 2026-11-25 08:58:00 | mail | History homework 25 Nov (Checkpoint p41, pp38–41) + Hastings notes (portal notification) | [[Messages/mail/DONE/2026-11-25 Aristidou Elena - portal notification\|open]] |
+| 2026-11-24 14:34:00 | mail | Globeducate Study Abroad 2027–28 (letter no.20 + poster; ages 11–14; coordinator Ms Yolanda Pilava) | [[Messages/mail/DONE/2026-11-24 Globeducate Study Abroad for 2027-28\|open]] |
+| 2026-11-24 06:30:00 | mail | Annual Christmas Fair Sat 28 Nov 15:00–20:00 – poster, programme, vendor map | [[Messages/mail/DONE/2026-11-24 Annual Christmas Fair\|open]] |
+| 2026-11-23 19:44:19 | portal | English Creative Writing in class Wed 25 Nov, "The Secret" (marked as a test) + presentation | [[Messages/edu portal/DONE/Charalambous Theodora 2026-11-23 19-44 English Creative Writing test 25 Nov The Secret\|open]] |
+| 2026-11-23 17:29:06 | portal | Correction: regular school uniform on 24 Nov (no free dress); bring a small notebook (Periods 1–2) | [[Messages/edu portal/DONE/Stavrou Panayiotis 2026-11-23 17-29 Regular uniform tomorrow, bring a small notebook\|open]] |
+| 2026-11-23 11:06:00 | mail | Digital Wellbeing Webinar for parents Tue 24 Nov 13:30–14:30 (Teams, registration) | [[Messages/mail/DONE/2026-11-23 Digital Wellbeing Webinar\|open]] |
+| 2026-11-23 10:21:46 | portal | History project deadline tomorrow (24 Nov) | [[Messages/edu portal/DONE/Aristidou Elena 2026-11-23 10-21 History project deadline reminder 24 Nov\|open]] |
+| 2026-11-23 10:17:12 | portal | Science homework: Student Book p26 questions 1–4 | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-23 10-17 Science homework page 26\|open]] |
+| 2026-11-23 08:26:00 | mail | History project deadline tomorrow 24 Nov (portal notification) | [[Messages/mail/DONE/2026-11-23 Aristidou Elena - portal notification\|open]] |
+| 2026-11-20 16:55:25 | portal | History project due Tue 24 Nov (Club Day: submit in the morning at office G124) | [[Messages/edu portal/DONE/Aristidou Elena 2026-11-20 16-55 History project due Tuesday 24 Nov, submit to G124\|open]] |
+| 2026-11-20 15:02:00 | mail | History project due Tue 24 Nov, Club Day: submit in the morning at G124 (portal notification) | [[Messages/mail/DONE/2026-11-20 Aristidou Elena - portal notification\|open]] |
+| 2026-11-20 12:20:08 | portal | Maths revision handout – solutions (attempt exercises again; revise class exercises too) | [[Messages/edu portal/DONE/Stephanou Andreas 2026-11-20 12-20 Maths revision handout solutions\|open]] |
+| 2026-11-20 12:00:20 | portal | Music test 27 Nov – revision handout | [[Messages/edu portal/DONE/Miltiadous Omiros 2026-11-20 12-00 Music test 27 Nov revision handout\|open]] |
+| 2026-11-19 11:43:54 | portal | History homework: Checkpoint page 35 | [[Messages/edu portal/DONE/Aristidou Elena 2026-11-19 11-43 History homework Checkpoint page 35\|open]] |
+| 2026-11-18 18:49:58 | portal | Greek test 2 on 26 Nov – syllabus, revision handout, solutions | [[Messages/edu portal/DONE/Anastasiadou Artemis 2026-11-18 18-49 Greek test 26 November syllabus and revision\|open]] |
+| 2026-11-18 18:08:00 | portal | Photo shoot tomorrow 19 Nov – white polo shirt + trousers/skirt (corrected date) | [[Messages/edu portal/DONE/Stavrou Panayiotis 2026-11-18 18-08 Photo shoot tomorrow 19 Nov (corrected date)\|open]] |
+| 2026-11-18 17:59:33 | portal | Photo shoot reminder (said 20 Nov – wrong date, corrected 8 minutes later: 19 Nov) | [[Messages/edu portal/DONE/Stavrou Panayiotis 2026-11-18 17-59 Photo shoot reminder (wrong date 20 Nov)\|open]] |
+| 2026-11-18 15:31:00 | mail | History Bee and Bowl Competition Sat 20 Mar 2027 (Years 1–6): form by 30 Nov, €30 deposit, workshop 2 Dec | [[Messages/mail/DONE/2026-11-18 PSS HISTORY BEE AND BOWL COMPETITION YEAR 1 -6\|open]] |
+| 2026-11-18 08:41:00 | mail | PTC 18 Nov: booking system problems – contact teachers by phone/4Schools or arrange another date; availability timetable | [[Messages/mail/DONE/2026-11-18 Parents-Teachers Conference - 18th November 2026\|open]] |
+| 2026-11-18 06:15:00 | mail | House of Poseidon/Platonas Bowling Event Fri 20 Nov (€15, Lower 17:00–18:00, Upper 18:00–19:00) | [[Messages/mail/DONE/2026-11-18 HOUSE OF POSEIDON PLATONAS BOWLING EVENT\|open]] |
+| 2026-11-18 06:15:00 | mail | Photo shoot uniform clarification: Years 1–5 Thu 19 Nov – white polo + trousers/skirt | [[Messages/mail/DONE/2026-11-18 Annual School Photo Shoot 2026 - UNIFORM CLARIFICATIONS\|open]] |
+| 2026-11-17 15:49:47 | portal | Uniform expectations: white polo, no black T-shirts, winter trousers / skort | [[Messages/edu portal/DONE/Kynigou Nicoletta 2026-11-17 15-49 Parental support with school uniform expectations\|open]] |
+| 2026-11-17 14:52:00 | mail | Annual school photo shoot: Years 1–5 Thu 19 Nov, Year 6 Fri 20 Nov – formal uniform | [[Messages/mail/DONE/2026-11-17 Annual School Photo Shoot 2026\|open]] |
+| 2026-11-17 14:16:00 | mail | Uniform expectations: white polo, no black T-shirts (portal notification) | [[Messages/mail/DONE/2026-11-17 Kynigou Nicoletta - portal notification\|open]] |
+| 2026-11-16 16:58:00 | mail | Christmas Fair 28 Nov – Parents' Association sponsors letter (businesses: products / gift vouchers) | [[Messages/mail/DONE/2026-11-16 PSS Christmas Fair - Sponsors Letter\|open]] |
+| 2026-11-16 16:08:00 | mail | Online Parents–Teachers Conference Wed 18 Nov (Teams; Lower School 15:00–17:00; booking until 14:00) | [[Messages/mail/DONE/2026-11-16 ONLINE PSS PARENTS - TEACHERS CONFERENCE - 18 NOVEMBER 2026\|open]] |
+| 2026-11-16 15:02:00 | mail | Lecture (in Greek) 19 Nov 19:00 – supporting teenagers during exams (stress, nutrition, sleep) | [[Messages/mail/DONE/2026-11-16 ΔΙΑΛΕΞΗ - Νους υγιής εν σώματι υγιεί\|open]] |
+| 2026-11-16 12:08:46 | portal | Maths test 23 Nov – second revision worksheet | [[Messages/edu portal/DONE/Stephanou Andreas 2026-11-16 12-08 Maths test 23 Nov second revision worksheet\|open]] |
+| 2026-11-16 10:16:51 | portal | Science test Wed 18 Nov – chapters, revision handout solutions | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-16 10-16 Science test 18 Nov revision solutions\|open]] |
+| 2026-11-16 10:12:00 | mail | Maths test 23 Nov – second revision worksheet (portal notification) | [[Messages/mail/DONE/2026-11-16 Stephanou Andreas - portal notification\|open]] |
+| 2026-11-14 18:40:06 | portal | Pack book bag; signed Env Science test; uniform; punctuality; Teams account needed for 18 Nov online PTC | [[Messages/edu portal/DONE/Martidou Panny 2026-11-14 18-40 Book bag, uniform, punctuality, Teams account for parent conference\|open]] |
+| 2026-11-14 16:45:00 | mail | Book bag, signed Env Science test, uniform, punctuality, Teams for 18 Nov PTC (portal notification) | [[Messages/mail/DONE/2026-11-14 Martidou Panny - portal notification\|open]] |
+| 2026-11-12 07:39:32 | portal | Drama test 20 Nov – revision notes (athletes submit project same day) | [[Messages/edu portal/DONE/Hillides Emilia 2026-11-12 07-39 Drama test 20 Nov revision notes\|open]] |
+| 2026-11-11 22:35:20 | portal | History assignment (A3 newspaper) replaces the semester test; deadline Tue 24 Nov | [[Messages/edu portal/DONE/Aristidou Elena 2026-11-11 22-35 History assignment replaces test, deadline 24 Nov\|open]] |
+| 2026-11-11 20:40:00 | mail | History assignment replaces the test; deadline 24 Nov (portal notification) | [[Messages/mail/DONE/2026-11-11 Aristidou Elena - portal notification\|open]] |
+| 2026-11-11 14:02:12 | portal | Science test Wed 18 Nov – chapters; homework revision handout Q3–4 | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-11 14-02 Science test 18 Nov revision started\|open]] |
+| 2026-11-11 11:00:50 | portal | History homework: Checkpoint 29, read pp30–33 | [[Messages/edu portal/DONE/Aristidou Elena 2026-11-11 11-00 History homework Checkpoint 29 and pages 30-33\|open]] |
+| 2026-11-11 10:14:00 | mail | Lecture 19 Nov 19:00 (Parents' Associations) – registration options, reply slip by 16 Nov | [[Messages/mail/DONE/2026-11-11 LECTURE\|open]] |
+| 2026-11-11 08:45:00 | mail | School uniform shop: Wednesdays 14:00–17:00 (Nov–Dec), Victuar online/phone, ACS Courier | [[Messages/mail/DONE/2026-11-11 School Uniform times updated\|open]] |
+| 2026-11-09 10:18:32 | portal | Science homework: Workbook p18 ex1–2, Student Book p24 Q2 | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-09 10-18 Science homework page 24\|open]] |
+| 2026-11-09 10:10:00 | mail | Reminder: Blood Donation Drive & Bone Marrow Registry Tue 10 Nov | [[Messages/mail/DONE/2026-11-09 REMINDER - BLOOD DONATION DRIVE & BONE MARROW REGISTRY - 10 NOVEMBER 2026\|open]] |
+| 2026-11-04 13:52:29 | portal | Science homework: Workbook pp16–17, Student Book p23 Q3–5 | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-04 13-52 Science homework pages 22-23\|open]] |
+| 2026-11-04 11:00:28 | portal | First History test results – review and sign the test paper | [[Messages/edu portal/DONE/Aristidou Elena 2026-11-04 11-00 History first test results, sign test paper\|open]] |
+| 2026-11-04 10:27:00 | mail | Christmas Fair 2026 invitation (28 Nov 15:00–20:00) + poster/programme | [[Messages/mail/DONE/2026-11-04 Christmas Fair 2026\|open]] |
+| 2026-11-04 00:37:14 | portal | Activate Teams; books; December exam procedure; NO SCHOOL 5–6 Nov; Blood drive 10 Nov | [[Messages/edu portal/DONE/Martidou Panny 2026-11-04 00-37 Teams account, books, December exam procedure, no school 5-6 Nov\|open]] |
+| 2026-11-03 22:42:00 | mail | Teams account, books, December exam procedure, NO SCHOOL 5–6 Nov (portal notification) | [[Messages/mail/DONE/2026-11-03 Martidou Panny - portal notification\|open]] |
+| 2026-11-03 17:45:21 | portal | Art assessment 4 Nov – revision handout; bring pencils and a pen; athletes later | [[Messages/edu portal/DONE/Stavrou Panayiotis 2026-11-03 17-45 Art assessment tomorrow 4 Nov, revision sheet\|open]] |
+| 2026-11-02 21:05:07 | portal | Science in Action optional project (grade booster), deadline Wed 11 Nov | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-02 21-05 Science in Action optional project deadline 11 Nov\|open]] |
+| 2026-11-02 20:34:34 | portal | Science homework: Workbook pp12–13 and 16, Student Book p19 Q4–6 | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-02 20-34 Science homework page 22\|open]] |
 | 2026-10-29 10:19:53 | portal | Environmental Science (Martidou): First Club Day 30 Oct – what to bring, mandatory (8 absences if absent) | [[Messages/edu portal/DONE/Martidou Panny 2026-10-29 10-19 First Club Day 30 October\|open]] |
 | 2026-10-29 09:39:33 | mail | FIRST CLUB DAY – 30 OCTOBER 2026 (attendance mandatory, uniform or PE, ends 14:00) | [[Messages/mail/DONE/2026-10-29 FIRST CLUB DAY - 30 OCTOBER 2026\|open]] |
 | 2026-10-29 08:25:09 | mail | Message notification – First Club Day (Martidou) | [[Messages/mail/DONE/2026-10-29 Martidou Panny - portal notification\|open]] |
