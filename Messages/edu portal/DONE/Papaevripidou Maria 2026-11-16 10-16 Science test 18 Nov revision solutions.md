@@ -4,6 +4,7 @@ subject: "Science"
 date: 2026-11-16 10:16:51
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # Science test Wed 18 Nov – chapters, revision handout solutions
@@ -28,3 +29,10 @@ Science teacher
 
 ## Attachments
 - [[Messages/edu portal/attachments/Year1_Revision_test2_Solutions.pdf|Year1_Revision_test2_Solutions.pdf]]
+
+## Содержимое вложений
+### Year1_Revision_test2_Solutions.pdf
+**Тип:** ответы · **Страниц:** 7
+**Кратко:** Science: ответы к Year1_Revision_test2.
+**Ключевые факты:** Правильные ответы к revision practice.
+**Текст:** полный текст — в файле вложения (167 строк).

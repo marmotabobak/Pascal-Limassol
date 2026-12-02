@@ -4,6 +4,7 @@ subject: "Environmental Science / Head of Year 1"
 date: 2026-11-14 18:40:06
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # Pack book bag; signed Env Science test; uniform; punctuality; Teams account needed for 18 Nov online PTC
@@ -32,3 +33,14 @@ Ms. Panny
 ## Attachments
 - [[Messages/edu portal/attachments/ENV SCI BK PGS 1-5 ANSWERS.pdf|ENV SCI BK PGS 1-5 ANSWERS.pdf]]
 - [[Messages/edu portal/attachments/ENV SCI BK PGS 10-11ANSWERS.pdf|ENV SCI BK PGS 10-11ANSWERS.pdf]]
+
+## Содержимое вложений
+### ENV SCI BK PGS 1-5 ANSWERS.pdf
+**Тип:** ответы · **Страниц:** 6
+**Кратко:** Environmental Science: ответы к книге стр. 1–5.
+**Ключевые факты:** не разобрано: PDF почти без текста (изображение).
+
+### ENV SCI BK PGS 10-11ANSWERS.pdf
+**Тип:** ответы · **Страниц:** 4
+**Кратко:** Environmental Science: ответы к книге стр. 9–11.
+**Ключевые факты:** не разобрано: PDF почти без текста (изображение).

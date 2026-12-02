@@ -4,6 +4,16 @@
 
 | datetime | source | topic | link |
 |---|---|---|---|
+| 2026-12-02 11:29:17 | portal | History handouts (William takes control of England): complete, return after Christmas | [[Messages/edu portal/DONE/Aristidou Elena 2026-12-02 11-29 History handouts William control of England\|open]] |
+| 2026-12-02 10:16:52 | mail | Reminder: A Semester Exam Timetable Dec 2026 (Lower School) + Examination Rules for pupils | [[Messages/mail/DONE/2026-12-02 KIND REMINDER A Semester Exam Timetable December 2026\|open]] |
+| 2026-12-02 09:38:38 | mail | History handouts notification (Aristidou) | [[Messages/mail/DONE/2026-12-02 Aristidou Elena - portal notification\|open]] |
+| 2026-12-01 15:41:09 | mail | Newsletter – October 2026 | [[Messages/mail/DONE/2026-12-01 Newsletter - October 2026\|open]] |
+| 2026-12-01 06:41:40 | mail | Bus arrangements during the examination period (letter 22, Years 4–6; departure 10:30) | [[Messages/mail/DONE/2026-12-01 BUS ARRANGEMENTS DURING THE EXAMINATION PERIOD\|open]] |
+| 2026-11-30 22:23:38 | portal | Env Science exam revision; hand in book, notebook, Revision Guide by Fri 4 Dec | [[Messages/edu portal/DONE/Martidou Panny 2026-11-30 22-23 Env Science exam revision hand in by Fri 4 Dec\|open]] |
+| 2026-11-30 20:46:11 | portal | Y1 English exam (11 Dec) – syllabus and revision | [[Messages/edu portal/DONE/Charalambous Theodora 2026-11-30 20-46 English exam revision and syllabus\|open]] |
+| 2026-11-30 20:24:52 | mail | Env Science exam revision notification (Martidou) | [[Messages/mail/DONE/2026-11-30 Martidou Panny - portal notification\|open]] |
+| 2026-11-30 14:35:09 | portal | English Literature exam (11 Dec) – syllabus, revision, presentations | [[Messages/edu portal/DONE/Mavrada Sophia 2026-11-30 14-35 English Literature exam revision materials\|open]] |
+| 2026-11-30 11:10:26 | portal | Science exam revision homework: handout Q8–16 | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-30 11-10 Science exam revision homework Q8-16\|open]] |
 | 2026-11-27 14:46:22 | mail | Calendar event: CHRISTMAS FAIR Sat 28 Nov (all day, main campus) | [[Messages/mail/DONE/2026-11-27 Event CHRISTMAS FAIR\|open]] |
 | 2026-11-27 09:13:03 | portal | Drama homework 27 Nov: read play p.17, draw a character | [[Messages/edu portal/DONE/Hillides Emilia 2026-11-27 09-13 Drama homework p17\|open]] |
 | 2026-11-27 08:28:01 | portal | Maths A' Semester exam syllabus (Units 1–4) + revision handout | [[Messages/edu portal/DONE/Stephanou Andreas 2026-11-27 08-28 Maths A Semester exam syllabus and revision handout\|open]] |

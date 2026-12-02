@@ -6,6 +6,7 @@ datetime: 2026-10-26 10:21
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "School uniform Shop times"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # School uniform Shop times

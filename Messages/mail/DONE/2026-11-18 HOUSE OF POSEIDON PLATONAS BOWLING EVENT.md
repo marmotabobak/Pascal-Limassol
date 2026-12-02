@@ -6,6 +6,7 @@ datetime: 2026-11-18 06:15
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "HOUSE OF POSEIDON/ PLATONAS BOWLING EVENT"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # HOUSE OF POSEIDON/ PLATONAS BOWLING EVENT
@@ -23,3 +24,15 @@ We look forward to see our students there! Kind Regards School Administration PA
 ## Attachments
 - [BOWLING REGISTRATION FORM.pdf](../attachments/BOWLING%20REGISTRATION%20FORM.pdf)
 - [BOWLING POSTER.pdf](../attachments/BOWLING%20POSTER.pdf)
+
+## Содержимое вложений
+### BOWLING REGISTRATION FORM.pdf
+**Тип:** форма · **Страниц:** 1
+**Кратко:** Форма регистрации команды на House of Poseidon Bowling Event.
+**Ключевые факты:** Поля: название команды; участники (имя, фамилия, класс). Форма заполняется письменно.
+**Текст:** полный текст — в файле вложения (0 строк).
+
+### BOWLING POSTER.pdf
+**Тип:** постер · **Страниц:** 1
+**Кратко:** Постер House of Poseidon Bowling Event (скан).
+**Ключевые факты:** не разобрано: OCR дал только обрывки; сведения о мероприятии — в тексте письма.

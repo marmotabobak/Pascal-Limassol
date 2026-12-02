@@ -6,6 +6,7 @@ datetime: 2026-10-23 17:49
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "Message notification"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # Message notification — Stephanou Andreas (Mathematics)

@@ -4,6 +4,7 @@ subject: "Mathematics"
 date: 2026-10-23 20:48:10
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # First Mathematics test marked and returned – parents to sign

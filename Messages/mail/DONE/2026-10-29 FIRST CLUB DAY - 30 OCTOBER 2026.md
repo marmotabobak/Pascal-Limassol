@@ -6,6 +6,7 @@ datetime: 2026-10-29 09:39
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "FIRST CLUB DAY - 30 OCTOBER 2026"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # FIRST CLUB DAY - 30 OCTOBER 2026

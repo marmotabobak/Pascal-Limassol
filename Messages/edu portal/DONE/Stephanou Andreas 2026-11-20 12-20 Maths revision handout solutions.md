@@ -4,6 +4,7 @@ subject: "Mathematics"
 date: 2026-11-20 12:20:08
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # Maths revision handout – solutions (attempt exercises again; revise class exercises too)
@@ -30,3 +31,10 @@ Mathematics Teacher
 
 ## Attachments
 - [[Messages/edu portal/attachments/REVISION_T2_SEM_A_YEAR_1_2026-2027.pdf|REVISION_T2_SEM_A_YEAR_1_2026-2027.pdf]]
+
+## Содержимое вложений
+### REVISION_T2_SEM_A_YEAR_1_2026-2027.pdf
+**Тип:** revision · **Страниц:** 18
+**Кратко:** Maths Year 1: revision к Test 2 (Semester A).
+**Ключевые факты:** Chapter 3: упрощение и составление алгебраических выражений, формулы, скобки; Chapter 4: сложение и вычитание дробей, дроби-десятичные-проценты, умножение на дробь.
+**Текст:** полный текст — в файле вложения (189 строк).

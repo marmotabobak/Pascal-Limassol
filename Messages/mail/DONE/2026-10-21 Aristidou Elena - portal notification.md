@@ -6,6 +6,7 @@ datetime: 2026-10-21 07:57
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "Message notification"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # Message notification — Aristidou Elena (History)

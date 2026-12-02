@@ -7,6 +7,7 @@ datetime: 2026-10-23 06:05
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "Message notification"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 # Message notification — Hillides Emilia (Drama), 2 сообщения
 

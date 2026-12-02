@@ -4,6 +4,7 @@ subject: "Computing"
 date: 2026-10-12 07:14:08
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # ICT test on 22/10/2026 – reminder

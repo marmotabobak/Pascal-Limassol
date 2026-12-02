@@ -6,6 +6,7 @@ datetime: 2026-11-26 07:20
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "GLOBEDUCATE STUDY ABROAD FOR 2027-28 (b)"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # GLOBEDUCATE STUDY ABROAD FOR 2027-28 (b)
@@ -19,3 +20,9 @@ Dear Parents, Please find attached the letter regarding Globeducate study abroad
 
 ## Attachments
 - [Globeducate Study Abroad for 2027-28 (b).pdf](../attachments/Globeducate%20Study%20Abroad%20for%202027-28%20(b).pdf)
+
+## Содержимое вложений
+### Globeducate Study Abroad for 2027-28 (b).pdf
+**Тип:** вложение · **Страниц:** 2
+**Кратко:** повторная версия брошюры/письма Globeducate Study Abroad 2027/28 (см. то же вложение в письме от 24 нояб).
+**Ключевые факты:** программа для учеников сети Globeducate 11–14 лет, наборы с сентября 2027; контакт — Study Abroad Coordinator Yolanda Pilava (в письме от 26 нояб и от 24 нояб адрес пишется по-разному: pilavaya@ / pilavay@ — проверить).

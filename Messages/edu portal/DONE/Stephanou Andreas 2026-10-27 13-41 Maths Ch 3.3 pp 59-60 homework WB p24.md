@@ -4,6 +4,7 @@ subject: "Mathematics"
 date: 2026-10-27 13:41:01
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # Maths 27 Oct: Chapter 3.3 (pp. 59–60); homework Workbook p. 24

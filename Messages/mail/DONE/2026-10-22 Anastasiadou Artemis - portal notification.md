@@ -6,6 +6,7 @@ datetime: 2026-10-22 13:42
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "Ειδοποίηση μηνύματος"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # Ειδοποίηση μηνύματος — Anastasiadou Artemis (Greek)

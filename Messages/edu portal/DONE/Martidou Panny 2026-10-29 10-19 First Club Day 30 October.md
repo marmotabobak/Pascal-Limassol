@@ -4,6 +4,7 @@ subject: "Environmental Science"
 date: 2026-10-29 10:19:53
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # First Club Day, Friday 30 October – what to bring

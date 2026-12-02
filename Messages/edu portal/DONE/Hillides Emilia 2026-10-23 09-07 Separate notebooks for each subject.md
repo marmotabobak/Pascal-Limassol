@@ -4,6 +4,7 @@ subject: "Drama"
 date: 2026-10-23 09:07:28
 source: edu4schools messages
 tags: [edu-portal, message]
+attachments_parsed: true
 ---
 
 # Separate notebooks for each subject

@@ -6,6 +6,7 @@ datetime: 2026-03-15 16:07
 from: "igor.urvantsev@gmail.com"
 subject: "Re: PASCAL International Education Lemesos"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # Re: PASCAL International Education Lemesos

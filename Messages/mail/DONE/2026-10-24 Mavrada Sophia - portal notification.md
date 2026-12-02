@@ -6,6 +6,7 @@ datetime: 2026-10-24 14:46
 from: "PASCAL Private Secondary School Lemesos <4schools-info@epafos.gr>"
 subject: "Message notification"
 tags: [pascal, message, mail]
+attachments_parsed: true
 ---
 
 # Message notification — Mavrada Sophia (English Literature)
