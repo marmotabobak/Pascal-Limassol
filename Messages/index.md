@@ -4,6 +4,20 @@
 
 | datetime | source | topic | link |
 |---|---|---|---|
+| 2026-12-07 13:41:08 | portal | History projects marked: collect Tue 8 Dec, T107, 08:00–13:00 | [[Messages/edu portal/DONE/Aristidou Elena 2026-12-07 13-41 History projects marked collect Tue 8 Dec\|open]] |
+| 2026-12-07 11:53:02 | mail | History projects notification (Aristidou) | [[Messages/mail/DONE/2026-12-07 Aristidou Elena - portal notification\|open]] |
+| 2026-12-07 09:26:15 | mail | Tuition & Fees Card (statement 7 Dec 2026) | [[Messages/mail/DONE/2026-12-07 Tuition & Fees Card\|open]] |
+| 2026-12-07 08:13:58 | mail | Globeducate Study Abroad 2027-28 (c): student interviews (letter 20c) | [[Messages/mail/DONE/2026-12-07 GLOBEDUCATE STUDY ABROAD FOR 2027-28 (c)\|open]] |
+| 2026-12-05 15:45:34 | portal | Science exam revision: answers to handout, workbook answers, class notes | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-12-05 15-45 Science exam revision answers and notes\|open]] |
+| 2026-12-04 20:16:36 | portal | School uniform reminder for the examination period | [[Messages/edu portal/DONE/Kynigou Nicoletta 2026-12-04 20-16 School uniform reminder for the examination period\|open]] |
+| 2026-12-04 18:45:37 | mail | School uniform reminder notification (Kynigou) | [[Messages/mail/DONE/2026-12-04 Kynigou Nicoletta - portal notification\|open]] |
+| 2026-12-04 11:37:01 | portal | Maths revision worksheet + solutions; arrive 30 min before exam | [[Messages/edu portal/DONE/Stephanou Andreas 2026-12-04 11-37 Maths revision worksheet solutions exam reminder\|open]] |
+| 2026-12-03 15:21:37 | portal | Greek (GFL) revision worksheet with class notes; second essay | [[Messages/edu portal/DONE/Anastasiadou Artemis 2026-12-03 15-21 Greek revision worksheet and second essay\|open]] |
+| 2026-12-03 13:29:11 | mail | Greek revision worksheet notification (Anastasiadou) | [[Messages/mail/DONE/2026-12-03 Anastasiadou Artemis - portal notification\|open]] |
+| 2026-12-02 18:39:45 | portal | Exam timetable, rules and bus arrangements (Form teacher 1B) | [[Messages/edu portal/DONE/Stavrou Panayiotis 2026-12-02 18-39 Exam timetable rules bus arrangements\|open]] |
+| 2026-12-02 16:37:10 | portal | Greek (GFL) revision booklet PDF; essay task updated | [[Messages/edu portal/DONE/Anastasiadou Artemis 2026-12-02 16-37 Greek revision booklet pdf updated essay\|open]] |
+| 2026-12-02 16:23:21 | portal | English: Year 1 revision key | [[Messages/edu portal/DONE/Charalambous Theodora 2026-12-02 16-23 English revision key\|open]] |
+| 2026-12-02 14:41:16 | mail | Greek revision booklet notification (Anastasiadou) | [[Messages/mail/DONE/2026-12-02 Anastasiadou Artemis - portal notification\|open]] |
 | 2026-12-02 11:29:17 | portal | History handouts (William takes control of England): complete, return after Christmas | [[Messages/edu portal/DONE/Aristidou Elena 2026-12-02 11-29 History handouts William control of England\|open]] |
 | 2026-12-02 10:16:52 | mail | Reminder: A Semester Exam Timetable Dec 2026 (Lower School) + Examination Rules for pupils | [[Messages/mail/DONE/2026-12-02 KIND REMINDER A Semester Exam Timetable December 2026\|open]] |
 | 2026-12-02 09:38:38 | mail | History handouts notification (Aristidou) | [[Messages/mail/DONE/2026-12-02 Aristidou Elena - portal notification\|open]] |
@@ -12,6 +26,7 @@
 | 2026-11-30 22:23:38 | portal | Env Science exam revision; hand in book, notebook, Revision Guide by Fri 4 Dec | [[Messages/edu portal/DONE/Martidou Panny 2026-11-30 22-23 Env Science exam revision hand in by Fri 4 Dec\|open]] |
 | 2026-11-30 20:46:11 | portal | Y1 English exam (11 Dec) – syllabus and revision | [[Messages/edu portal/DONE/Charalambous Theodora 2026-11-30 20-46 English exam revision and syllabus\|open]] |
 | 2026-11-30 20:24:52 | mail | Env Science exam revision notification (Martidou) | [[Messages/mail/DONE/2026-11-30 Martidou Panny - portal notification\|open]] |
+| 2026-11-30 18:47:32 | mail | English revision & syllabus notification (Charalambous) | [[Messages/mail/DONE/2026-11-30 Charalambous Theodora - portal notification\|open]] |
 | 2026-11-30 14:35:09 | portal | English Literature exam (11 Dec) – syllabus, revision, presentations | [[Messages/edu portal/DONE/Mavrada Sophia 2026-11-30 14-35 English Literature exam revision materials\|open]] |
 | 2026-11-30 11:10:26 | portal | Science exam revision homework: handout Q8–16 | [[Messages/edu portal/DONE/Papaevripidou Maria 2026-11-30 11-10 Science exam revision homework Q8-16\|open]] |
 | 2026-11-27 14:46:22 | mail | Calendar event: CHRISTMAS FAIR Sat 28 Nov (all day, main campus) | [[Messages/mail/DONE/2026-11-27 Event CHRISTMAS FAIR\|open]] |
@@ -83,9 +98,9 @@
 | 2026-10-26 10:21:54 | mail | School uniform Shop times (Wednesdays 14:00–17:00 in Nov–Dec; closed 28 Oct) | [[Messages/mail/DONE/2026-10-26 School uniform Shop times\|open]] |
 | 2026-10-25 14:49:39 | mail | REMINDER – Blood Donation Drive & Bone Marrow Registry – 10 November 2026 | [[Messages/mail/DONE/2026-10-25 REMINDER - BLOOD DONATION DRIVE & BONE MARROW REGISTRY - 10 NOVEMBER 2026\|open]] |
 | 2026-10-25 14:11:33 | mail | A Semester Exam Timetable December 2026 (Lower School): 8 Dec Greek/GFL, 11 Dec English, 15 Dec Science, 18 Dec Maths | [[Messages/mail/DONE/2026-10-25 A Semester Exam Timetable December 2026\|open]] |
-| 2026-10-24 | portal (Useful documents) | INVITATION – celebration of 28 October 1940 anniversary (Tuesday 27 Oct 2026, 11:15) | [[Messages/edu portal/attachments/INVITATION 28 October Celebration.pdf\|open]] |
 | 2026-10-24 17:45:49 | portal | English Literature (Mavrada): test Friday 13 November – syllabus, revision, presentations | [[Messages/edu portal/DONE/Mavrada Sophia 2026-10-24 17-45 Literature Test 13 November\|open]] |
 | 2026-10-24 14:46:42 | mail | Message notification – Literature Test 13 November (Mavrada) | [[Messages/mail/DONE/2026-10-24 Mavrada Sophia - portal notification\|open]] |
+| 2026-10-24 | portal (Useful documents) | INVITATION – celebration of 28 October 1940 anniversary (Tuesday 27 Oct 2026, 11:15) | [[Messages/edu portal/attachments/INVITATION 28 October Celebration.pdf\|open]] |
 | 2026-10-23 20:48:10 | portal | First Mathematics test marked and returned – parents to sign and return | [[Messages/edu portal/DONE/Stephanou Andreas 2026-10-23 20-48 First Mathematics test marked - sign and return\|open]] |
 | 2026-10-23 17:49:14 | mail | Message notification – Mathematics test returned (Stephanou) | [[Messages/mail/DONE/2026-10-23 Stephanou Andreas - portal notification\|open]] |
 | 2026-10-23 09:07:28 | portal | Drama (Hillides): separate notebooks for each subject | [[Messages/edu portal/DONE/Hillides Emilia 2026-10-23 09-07 Separate notebooks for each subject\|open]] |
