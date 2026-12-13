@@ -5,7 +5,7 @@ updated: 2026-10-11
 ---
 # 12 · Здоровье, безопасность, благополучие и пропуски
 
-> Источники: Welcome Pack (пакет документов для новых семей) §2, §3, §7; Navigation Pack §6; Letter to Parents no. 8/26-27 от 30 сентября 2026 ([[2026-12-07 PUBLIC/attachments/STUDENT ABSENCES AND DEPARTURE FROM SCHOOL.pdf|STUDENT ABSENCES AND DEPARTURE FROM SCHOOL.pdf]]); Behavioural Contract (договор о поведении). Часть [[00 README - Knowledge Base Index|базы знаний]].
+> Источники: Welcome Pack (пакет документов для новых семей) §2, §3, §7; Navigation Pack §6; Letter to Parents no. 8/26-27 от 30 сентября 2026 ([[2026-12-13 PUBLIC/attachments/STUDENT ABSENCES AND DEPARTURE FROM SCHOOL.pdf|STUDENT ABSENCES AND DEPARTURE FROM SCHOOL.pdf]]); Behavioural Contract (договор о поведении). Часть [[00 README - Knowledge Base Index|базы знаний]].
 
 ## 1. Пропуски и уход из школы раньше времени (официальная процедура, 30 сентября 2026)
 - **Как можно раньше сообщите в School Office (школьную канцелярию) по телефону или e-mail с указанием причины:** **22509400** (голосовая почта с 14 окт 2026 не работает — добавочные 22509401 / 402 / 403), **adminlem@pascal.ac.cy** (классного руководителя можно также уведомить через 4Schools).

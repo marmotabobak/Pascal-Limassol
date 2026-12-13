@@ -5,7 +5,7 @@ updated: 2026-10-11
 ---
 # 15 · Летняя школа PASCAL (Summer School) 2026 (завершена)
 
-> Источники: рекламное письмо школы от 2 апреля; Info Pack ([[2026-12-07 PUBLIC/attachments/Info Pack Summer School 2026 Final.pdf|Info Pack Summer School 2026 Final.pdf]]); меню ([[2026-12-07 PUBLIC/attachments/Summer camp menu 2026.pdf|Summer camp menu 2026.pdf]]). Часть [[00 README - Knowledge Base Index|базы знаний]].
+> Источники: рекламное письмо школы от 2 апреля; Info Pack ([[2026-12-13 PUBLIC/attachments/Info Pack Summer School 2026 Final.pdf|Info Pack Summer School 2026 Final.pdf]]); меню ([[2026-12-13 PUBLIC/attachments/Summer camp menu 2026.pdf|Summer camp menu 2026.pdf]]). Часть [[00 README - Knowledge Base Index|базы знаний]].
 
 ## 1. Программа
 - **Даты:** пн **22 июня – пт 31 июля 2026**, 6 недель, возраст **3–13 лет**, кампусы Lefkosia, Larnaka и **Lemesos City Centre (40 Omirou Street, 3095 — Main Entrance)**; бронирование в порядке живой очереди; завтрак, второй завтрак (перекус) и обед включены; еженедельные экскурсии; плавание/навыки в воде.

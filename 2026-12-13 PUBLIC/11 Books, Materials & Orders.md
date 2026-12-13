@@ -5,7 +5,7 @@ updated: 2026-10-17
 ---
 # 11 · Книги, материалы и заказы
 
-> Источники: письмо о запуске платформы ([[2026-12-07 PUBLIC/attachments/PSS -26 26 SCHOOL BOOKS (SECONDARY LIMASSOL MAIN).pdf|PSS -26 26 SCHOOL BOOKS (SECONDARY LIMASSOL MAIN).pdf]], рассылка от 19 августа 2026), Letter no. 4/26-27 от 8 сентября ([[2026-12-07 PUBLIC/attachments/IMPORTANT UPDATE REGARDING BOOK ORDERS AND START OF THE ACADEMIC YEAR.pdf|IMPORTANT UPDATE REGARDING BOOK ORDERS AND START OF THE ACADEMIC YEAR.pdf]]), обновление 4Schools от 28 сентября, сообщения учителей. Часть [[00 README - Knowledge Base Index|базы знаний]].
+> Источники: письмо о запуске платформы ([[2026-12-13 PUBLIC/attachments/PSS -26 26 SCHOOL BOOKS (SECONDARY LIMASSOL MAIN).pdf|PSS -26 26 SCHOOL BOOKS (SECONDARY LIMASSOL MAIN).pdf]], рассылка от 19 августа 2026), Letter no. 4/26-27 от 8 сентября ([[2026-12-13 PUBLIC/attachments/IMPORTANT UPDATE REGARDING BOOK ORDERS AND START OF THE ACADEMIC YEAR.pdf|IMPORTANT UPDATE REGARDING BOOK ORDERS AND START OF THE ACADEMIC YEAR.pdf]]), обновление 4Schools от 28 сентября, сообщения учителей. Часть [[00 README - Knowledge Base Index|базы знаний]].
 
 ## 1. Онлайн-платформа заказа книг (e-shop Globeducate)
 - URL: **https://books.globeducate.ac.cy** — запущена в **понедельник, 24 августа 2026 г.** (общий e-shop школ Globeducate на Кипре). Поддержка: **eshop@globeducate.ac.cy**; по вопросам доступа к платформе, входа, Major Elective Subjects или уровня GFL обращаться к **School Secretaries** (школьным секретарям).
@@ -22,16 +22,16 @@ updated: 2026-10-17
 ## 2. Книги/ресурсы, названные учителями (Year 1)
 | Предмет | Ресурс |
 |---|---|
-| Science | Pearson **"Exploring Science International 7"** Student Book и Workbook (присланные страницы: [[2026-12-07 PUBLIC/attachments/Book_7a-c.pdf|Book_7a-c.pdf]], [[2026-12-07 PUBLIC/attachments/Workbook_7a-c.pdf|Workbook_7a-c.pdf]]) |
-| Environmental Science | Env. Science Book (страницы, подготовленные школой) стр. 1–5 [[2026-12-07 PUBLIC/attachments/ENV SCI Book pgs 1-5.pdf|ENV SCI Book pgs 1-5.pdf]], стр. 6 [[2026-12-07 PUBLIC/attachments/ENV SCI BK PG 6.pdf|ENV SCI BK PG 6.pdf]]; сборник для повторения |
-| Maths | **Book 7 – Student Book** (глава 2.4, стр. 35–36) и **Book 7 – Workbook**; материал [[2026-12-07 PUBLIC/attachments/year 1 2.4 and 2.5.pdf|year 1 2.4 and 2.5.pdf]] |
-| History | **KS3 History Book 1 "Monarchs, Monks and Migrants"** ([[2026-12-07 PUBLIC/attachments/KS3-History-Book-1-Monarchs-Monks-and-Migrants copy.pdf|KS3-History-Book-1-Monarchs-Monks-and-Migrants copy.pdf]]); раздаточный материал "What is History?" ([[2026-12-07 PUBLIC/attachments/What is History Worksheet Sep 2026.docx|What is History Worksheet Sep 2026.docx]]); распечатки, выданные на уроках |
+| Science | Pearson **"Exploring Science International 7"** Student Book и Workbook (присланные страницы: [[2026-12-13 PUBLIC/attachments/Book_7a-c.pdf|Book_7a-c.pdf]], [[2026-12-13 PUBLIC/attachments/Workbook_7a-c.pdf|Workbook_7a-c.pdf]]) |
+| Environmental Science | Env. Science Book (страницы, подготовленные школой) стр. 1–5 [[2026-12-13 PUBLIC/attachments/ENV SCI Book pgs 1-5.pdf|ENV SCI Book pgs 1-5.pdf]], стр. 6 [[2026-12-13 PUBLIC/attachments/ENV SCI BK PG 6.pdf|ENV SCI BK PG 6.pdf]]; сборник для повторения |
+| Maths | **Book 7 – Student Book** (глава 2.4, стр. 35–36) и **Book 7 – Workbook**; материал [[2026-12-13 PUBLIC/attachments/year 1 2.4 and 2.5.pdf|year 1 2.4 and 2.5.pdf]] |
+| History | **KS3 History Book 1 "Monarchs, Monks and Migrants"** ([[2026-12-13 PUBLIC/attachments/KS3-History-Book-1-Monarchs-Monks-and-Migrants copy.pdf|KS3-History-Book-1-Monarchs-Monks-and-Migrants copy.pdf]]); раздаточный материал "What is History?" ([[2026-12-13 PUBLIC/attachments/What is History Worksheet Sep 2026.docx|What is History Worksheet Sep 2026.docx]]); распечатки, выданные на уроках |
 | Drama | **"Forty short plays"** (сцена для прослушивания; "Fish" стр. 6–8) |
 | Art | Альбом для эскизов + список материалов ниже |
 Пока книги не прибыли, ученикам нужны тетрадь и пенал; по одной пластиковой папке на каждый предмет; дневник для домашних заданий.
 
 ## 3. Материалы для рисования и альбом (Lower School 2026-27)
-Источник: [[2026-12-07 PUBLIC/attachments/Art Materials for Lower School.pdf|Art Materials for Lower School.pdf]] (прислано P. Stavrou 11 сентября; товары покупаются в магазине **APOSTROPHE art shop** со **скидкой 10% на весь год** при предъявлении PDF).
+Источник: [[2026-12-13 PUBLIC/attachments/Art Materials for Lower School.pdf|Art Materials for Lower School.pdf]] (прислано P. Stavrou 11 сентября; товары покупаются в магазине **APOSTROPHE art shop** со **скидкой 10% на весь год** при предъявлении PDF).
 | Позиция | Цена | Комментарий |
 |---|---|---|
 | Альбом для эскизов A4 "Bull" с чёрной обложкой | €7.00 | Выдаётся на уроке после оплаты; **покупать в школе — наличными в Art Department (Ms Thalia)**; **пятница, 2 октября 2026 г. — последний день** покупки в школе, позже — в книжном магазине |

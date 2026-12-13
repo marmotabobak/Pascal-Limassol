@@ -1,7 +1,7 @@
 ---
 title: Расписание, тесты и оценивание (Year 1B)
 tags: [pascal, kb, timetable, tests, makar]
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 # 04 · Расписание, тесты и оценивание — Year 1B
 
@@ -85,8 +85,8 @@ updated: 2026-12-07
 
 | Дата | Экзамен |
 |---|---|
-| Вт 8 дек | Greek / GFL |
-| Пт 11 дек | English |
+| Вт 8 дек (прошло) | Greek / GFL |
+| Пт 11 дек (прошло) | English |
 | Вт 15 дек | Science (Year 1 — 1 час) |
 | Пт 18 дек | Maths |
 
@@ -95,7 +95,7 @@ updated: 2026-12-07
 - **Maths — экзамен 18 дек** (Stephanou, 27 нояб): syllabus A' Semester (Unit 1 Analysing and displaying data; Unit 2 Number skills; Unit 3 Equations, functions and formulae; Unit 4 Fractions; Student Book 7 и Workbook) и revision handout (15 стр.): [[Messages/edu portal/attachments/Y1 Exam A syllabus 26-27.pdf|Y1 Exam A syllabus 26-27.pdf]], [[Messages/edu portal/attachments/Y1 revision Exam A 26-27.pdf|Y1 revision Exam A 26-27.pdf]].
 - **English Literature** (Mavrada, 26 нояб): проверенные работы по Literature выдаются 27 нояб — **подписать и вернуть в школу**; учитель просит регулярно повторять перед экзаменами.
 - **English — экзамен 11 дек** (Theodora Charalambous, 30 нояб): Student's Book Units 1–3 (стр. 4–51), Workbook стр. 2–22; чтение, лексика, Passive, First Conditional, literary devices, статья — [[Messages/edu portal/attachments/Y1 ENGLISH LANGUAGE EXAM SYLLABUS.docx|Y1 ENGLISH LANGUAGE EXAM SYLLABUS.docx]], [[Messages/edu portal/attachments/revision for exams y1.docx|revision for exams y1.docx]].
-- **English Literature — экзамен 11 дек** (Mavrada, 30 нояб): «The Lion, the Witch and the Wardrobe», главы 1–5, характеристика White Witch и Mr Tumnus — [[Messages/edu portal/attachments/Y1 ENGLISH LITERATURE EXAM SYLLABUS.pdf|Y1 ENGLISH LITERATURE EXAM SYLLABUS.pdf]], [[Messages/edu portal/attachments/Y1 Literature Exam Revision.pdf|Y1 Literature Exam Revision.pdf]], презентации по главам.
+- **English Literature — экзамен 11 дек** (прошло; Mavrada, 30 нояб; ключ ответов к revision handout — 9 дек: [[Messages/edu portal/attachments/Y1 exam revision key.pdf|Y1 exam revision key.pdf]]): «The Lion, the Witch and the Wardrobe», главы 1–5, характеристика White Witch и Mr Tumnus — [[Messages/edu portal/attachments/Y1 ENGLISH LITERATURE EXAM SYLLABUS.pdf|Y1 ENGLISH LITERATURE EXAM SYLLABUS.pdf]], [[Messages/edu portal/attachments/Y1 Literature Exam Revision.pdf|Y1 Literature Exam Revision.pdf]], презентации по главам.
 - **Science — экзамен 15 дек, 1 час** (Papaevripidou, 30 нояб): весь курс 7Aa–7Bb; ДЗ — вопросы 8–16 revision handout — [[Messages/edu portal/attachments/Year_1_Exam_Science_Revision.pdf|Year_1_Exam_Science_Revision.pdf]]. **Env Science** (Martidou, 30 нояб): Science Exam Revision Guide; book, notebook и Revision Guide сдать до пт 4 дек.
 - **History** (Aristidou, 2 дек): два handout выполнить и вернуть после каникул; перечитать презентацию к следующему тесту (после каникул).
 - **Правила экзаменов для учеников** (письмо 2 дек): тишина; выходить можно только в последние 30 минут; телефоны, смарт-часы, наушники сдаются до начала, сумки — у входа; на столе только ручки, карандаши, ластики и разрешённое; за телефон/устройство/шпаргалку/разговоры — дисквалификация или 5% за экзамен; вода — только без этикеток; подписать работу (имя, класс); по сигналу немедленно прекратить — [[Messages/mail/attachments/EXAMINATION RULES AND REGULATIONS FOR PUPILS.pdf|EXAMINATION RULES AND REGULATIONS FOR PUPILS.pdf]].

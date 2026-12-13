@@ -5,7 +5,7 @@ updated: 2026-10-11
 ---
 # 09 · Транспорт — школьный автобус 2026-27
 
-> Источники: Letter to Parents no. 2/26-27 от 14 июля 2026 ([[Messages/mail/attachments/BUS SERVICE 2026-27.pdf|BUS SERVICE 2026-27.pdf]]; письма [[2026-07-15 School Bus Service Registration for Academic Year 2026–2027|2026-07-15 School Bus Service Registration for Academic Year 2026–2027]] от 15 июля и напоминание [[2026-07-20 REMINDER - School Bus Service Registration for 2026–2027|2026-07-20 REMINDER - School Bus Service Registration for 2026–2027]] от 20 июля), регистрационная форма 4Schools (данные о маршрутах и остановках записаны в заметке хранилища `Pascal School - Overview.md`), приветственное письмо от 9 сентября. Часть [[00 README - Knowledge Base Index|базы знаний]].
+> Источники: Letter to Parents no. 2/26-27 от 14 июля 2026 ([[2026-12-13 PUBLIC/attachments/BUS SERVICE 2026-27.pdf|BUS SERVICE 2026-27.pdf]]; рассылка 15 июля и напоминание 20 июля), регистрационная форма 4Schools (маршруты и остановки), приветственное письмо от 9 сентября. Часть [[00 README - Knowledge Base Index|базы знаний]].
 
 ## 1. Услуга
 - Оператор: **P.E.A.L TA KRASOCHORIA LTD** ("PERIF.ET.AGR.LEOF.TA KRASOXORIA LTD"). Контакты: **Ms Theognosia 99349058**, **Ms Dimitra 99347676**; фотографии для проездного отправлять на **info@pealkrasochoriabuses.com**.
@@ -23,8 +23,6 @@ updated: 2026-10-11
 - **Скидка для братьев и сестёр:** €100 на каждого ребёнка, если братья/сёстры ездят на автобусе в обе стороны.
 - **Регистрация:** онлайн через форму Google (одна форма на ребёнка) **до пятницы, 28 августа 2026 г.** (заявки принимались с 15 июля по 28 августа). Поздние заявки действуют с **14 сентября 2026 г.**
 - **Проездной:** отправить автобусной компании по e-mail свежую фотографию как на паспорт.
-- **Не покрывается Exness** (School Administration, 19 августа 2026).
-- **Решение, записанное в семейном бюджете:** *школьный автобус (в обе стороны, €1,550) вычеркнут* — Makar не пользуется школьным автобусом (по состоянию на заметку о бюджете).
 
 ## 3. Поля регистрационной формы (как записано)
 Имя и фамилия ученика; Year group (Year 1–6); контактный номер родителя/опекуна; желаемая услуга (**в одну сторону** — только утром, или **в обе стороны**); желаемое время возвращения при поездке в обе стороны (**14:00 / 15:45 / 17:45**); утренняя остановка (одна из списка маршрута); остановка при возвращении.
@@ -45,7 +43,7 @@ updated: 2026-10-11
 | 11 | Pyrgos → Parklane → Amara → Agios Tychonas → Linopetra → Mesa Geitonia |
 | 12 | Mesa Geitonia (AJAX Hotel → Vashiotis → Superhome Center) |
 
-**Обратные рейсы:** **14:00** (отправление от школы ~14:00) — Polemidia/Ypsonas/Kolossi, Havouzas/Tsireion, Germasogeia, центр города (Makarios Ave/Zakaki), Linopetra/Mesa Geitonia, Agios Athanasios/Germasogeia; **15:45** (отправление ~16:00) — те же районы примерно на 2 часа позже, плюс отели Agios Tychonas, Parklane, Pyrgos Bakery; **17:45** (отправление ~18:05) — Tsiartas → Katsikides → Sport Direct → NAIS → K-Cineplex → Pizza Hut → Omirou → Kato Polemidia → Ypsonas (прибытие ~19:25). Семья живёт в Kapsalos (автобус 10 обслуживает "Agias Fylaxeos → Kapsalos").
+**Обратные рейсы:** **14:00** (отправление от школы ~14:00) — Polemidia/Ypsonas/Kolossi, Havouzas/Tsireion, Germasogeia, центр города (Makarios Ave/Zakaki), Linopetra/Mesa Geitonia, Agios Athanasios/Germasogeia; **15:45** (отправление ~16:00) — те же районы примерно на 2 часа позже, плюс отели Agios Tychonas, Parklane, Pyrgos Bakery; **17:45** (отправление ~18:05) — Tsiartas → Katsikides → Sport Direct → NAIS → K-Cineplex → Pizza Hut → Omirou → Kato Polemidia → Ypsonas (прибытие ~19:25).
 
 ## 5. Прочие сведения о транспорте
 - Ученики входят через специальные **ворота для учеников** (Gate 1), а не через Reception; родители забирают рано уходящих учеников только по процедуре через кабинет Assistant Head ([[12 Health, Safety, Wellbeing & Absences]]).
@@ -53,6 +51,6 @@ updated: 2026-10-11
 - Среда в Summer School (плавание): учеников возят автобусом в бассейн Main Campus ([[15 Summer School 2026]]).
 
 ## 6. Автобусы в период экзаменов A' Semester (7–18 дек 2026)
-Письмо school №22/26-27 от 30 нояб (Head Teacher Victor Antoniou; в рассылке — **для Years 4–6**, для Year 1 прямо не указано — **проверить**): утренние автобусы работают как обычно; ученики приходят только в дни экзаменов и уходят после них; после экзаменов автобусы идут по обычным маршрутам, посадка **только по действующей bus card**. Время отправления из школы: **7 дек — 11:10; 8, 9, 10, 11, 14, 15, 16, 17, 18 дек — 10:30**. Последний день уроков — пт 4 дек. Файл: [[Messages/mail/attachments/Bus Arrangements During the Examination Period (Years 4-6).pdf|Bus Arrangements During the Examination Period (Years 4-6).pdf]].
+Письмо school №22/26-27 от 30 нояб (Head Teacher Victor Antoniou; в рассылке — **для Years 4–6**, для Year 1 прямо не указано — **проверить**): утренние автобусы работают как обычно; ученики приходят только в дни экзаменов и уходят после них; после экзаменов автобусы идут по обычным маршрутам, посадка **только по действующей bus card**. Время отправления из школы: **7 дек — 11:10; 8, 9, 10, 11, 14, 15, 16, 17, 18 дек — 10:30**. Последний день уроков — пт 4 дек. Файл: [[2026-12-13 PUBLIC/attachments/Bus Arrangements During the Examination Period (Years 4-6).pdf|Bus Arrangements During the Examination Period (Years 4-6).pdf]].
 
 Уточнение от 2 дек (Form teacher 1B Stavrou): с понедельника 7 дек ученики приходят в школу только в дни экзаменов; письмо об автобусах (Years 4–6) прикреплено к его сообщению — для Year 1 расписание автобусов в дни экзаменов по-прежнему **проверить**.

@@ -14,9 +14,9 @@ attachments_parsed: true
 Прикреплены расписание экзаменов A' Semester, правила экзаменов и информация об автобусах. **Пятница — последний день уроков; с понедельника ученики приходят в школу только в дни своих экзаменов.** — Panagiotis Stavrou, Art Teacher, Form Teacher 1B.
 
 ## Attachments
-- [[Messages/edu portal/attachments/A Semester Exam Timetable December 2026 lower.pdf|A Semester Exam Timetable December 2026 lower.pdf]]
-- [[Messages/edu portal/attachments/EXAMINATION RULES AND REGULATIONS FOR PUPILS.pdf|EXAMINATION RULES AND REGULATIONS FOR PUPILS.pdf]]
-- [[Messages/edu portal/attachments/Bus Arrangements During the Examination Period (Years 4-6).pdf|Bus Arrangements During the Examination Period (Years 4-6).pdf]]
+- [[Messages/mail/attachments/A Semester Exam Timetable December 2026 lower.pdf|A Semester Exam Timetable December 2026 lower.pdf]]
+- [[Messages/mail/attachments/EXAMINATION RULES AND REGULATIONS FOR PUPILS.pdf|EXAMINATION RULES AND REGULATIONS FOR PUPILS.pdf]]
+- [[Messages/mail/attachments/Bus Arrangements During the Examination Period (Years 4-6).pdf|Bus Arrangements During the Examination Period (Years 4-6).pdf]]
 
 ## Содержимое вложений
 ### A Semester Exam Timetable December 2026 lower.pdf

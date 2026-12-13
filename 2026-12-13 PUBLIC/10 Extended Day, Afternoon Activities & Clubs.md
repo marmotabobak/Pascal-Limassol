@@ -5,7 +5,7 @@ updated: 2026-10-17
 ---
 # 10 · Дополнительный продлённый день (Extended Day), послеобеденные занятия (Afternoon Activities) и Club Days
 
-> Источники: Letter to Parents no. 3/26-27 от 3 августа 2026 ([[2026-12-07 PUBLIC/attachments/OPTIONAL EXTENDED DAY PROGRAMME 2026-27.pdf|OPTIONAL EXTENDED DAY PROGRAMME 2026-27.pdf]]); приветственные письма от 9 и 11 сентября; Club Handbook ([[2026-12-07 PUBLIC/attachments/Club Handbook 2026.pdf|Club Handbook 2026.pdf]], рассылка 30 сентября, напоминания 2 и 3 октября). Часть [[00 README - Knowledge Base Index|базы знаний]].
+> Источники: Letter to Parents no. 3/26-27 от 3 августа 2026 ([[2026-12-13 PUBLIC/attachments/OPTIONAL EXTENDED DAY PROGRAMME 2026-27.pdf|OPTIONAL EXTENDED DAY PROGRAMME 2026-27.pdf]]); приветственные письма от 9 и 11 сентября; Club Handbook ([[2026-12-13 PUBLIC/attachments/Club Handbook 2026.pdf|Club Handbook 2026.pdf]], рассылка 30 сентября, напоминания 2 и 3 октября). Часть [[00 README - Knowledge Base Index|базы знаний]].
 
 ## 1. Две сессии после 14:00
 - **Session One 14:25–15:45:** выбрать **Academic/Homework Support** (академическая поддержка / помощь с домашними заданиями) *или* **Afternoon Activities** (послеобеденные занятия).

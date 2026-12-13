@@ -4,6 +4,9 @@
 
 | datetime | source | topic | link |
 |---|---|---|---|
+| 2026-12-09 13:14:48 | portal | English Literature: revision answer key (Mavrada) | [[Messages/edu portal/DONE/Mavrada Sophia 2026-12-09 13-14 English Literature revision answer key\|open]] |
+| 2026-12-08 08:43:15 | portal | Charity collection reminder until 16 Dec (Stylianou) | [[Messages/edu portal/DONE/Stylianou Marina 2026-12-08 08-43 Charity collection reminder until 16 Dec\|open]] |
+| 2026-12-08 07:15:39 | mail | Charity collection reminder notification (Stylianou) | [[Messages/mail/DONE/2026-12-08 Stylianou Marina - portal notification\|open]] |
 | 2026-12-07 13:41:08 | portal | History projects marked: collect Tue 8 Dec, T107, 08:00–13:00 | [[Messages/edu portal/DONE/Aristidou Elena 2026-12-07 13-41 History projects marked collect Tue 8 Dec\|open]] |
 | 2026-12-07 11:53:02 | mail | History projects notification (Aristidou) | [[Messages/mail/DONE/2026-12-07 Aristidou Elena - portal notification\|open]] |
 | 2026-12-07 09:26:15 | mail | Tuition & Fees Card (statement 7 Dec 2026) | [[Messages/mail/DONE/2026-12-07 Tuition & Fees Card\|open]] |

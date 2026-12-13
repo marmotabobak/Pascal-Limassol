@@ -5,7 +5,7 @@ updated: 2026-10-11
 ---
 # 07 · Оплата, платежи и прайс-лист
 
-> Источники: [[2026-12-07 PUBLIC/attachments/PASCALSecondarySchoolLEMESOSfeesfor2026-27.pdf|PASCALSecondarySchoolLEMESOSfeesfor2026-27.pdf]] (прайс-лист, обновлён 15/12/2025) и общие документы школы о зачислении. Часть [[00 README - Knowledge Base Index|Базы знаний]]. *Не является юридической или финансовой консультацией; уточняйте в школьном офисе (School Office).*
+> Источники: [[2026-12-13 PUBLIC/attachments/PASCALSecondarySchoolLEMESOSfeesfor2026-27.pdf|PASCALSecondarySchoolLEMESOSfeesfor2026-27.pdf]] (прайс-лист, обновлён 15/12/2025) и общие документы школы о зачислении. Часть [[00 README - Knowledge Base Index|Базы знаний]]. *Не является юридической или финансовой консультацией; уточняйте в школьном офисе (School Office).*
 
 ## 1. Плата за обучение в PSS 2026/27 (прайс-лист)
 | Год обучения | Ученики Years 1–3 | Продолжающие и новые ученики Years 4–6 |
@@ -53,7 +53,7 @@ updated: 2026-10-11
 8. Зачисление на следующий год принимается только после погашения причитающихся платежей.
 9. **Закон о противодействии отмыванию денег:** школа не может принимать **наличные свыше €10,000 на семью за учебный год** (все платежи, кроме школьной столовой).
 10. Способы оплаты: дебетовая/кредитная карта, **JCC Smart** (онлайн: www.jccsmart.com), банковский перевод, ежемесячные взносы по карте, постоянное поручение, чек (в пользу **PASCAL EDUCATION (CYPRUS) LTD**), оплата картой в школе.
-11. Плата за начальную школу и прочие сборы указаны в [[2026-12-07 PUBLIC/attachments/PASCAL Kindergarten and Primary School LEMESOS fees for 2026-27.pdf|PASCAL Kindergarten and Primary School LEMESOS fees for 2026-27.pdf]] (см. [[16 Other Campuses, Reference Documents & Group Info]]).
+11. Плата за начальную школу и прочие сборы указаны в [[2026-12-13 PUBLIC/attachments/PASCAL Kindergarten and Primary School LEMESOS fees for 2026-27.pdf|PASCAL Kindergarten and Primary School LEMESOS fees for 2026-27.pdf]] (см. [[16 Other Campuses, Reference Documents & Group Info]]).
 
 ### Банковские реквизиты для переводов (корпоративный счёт школы, из прайс-листа)
 Название счёта **PASCAL Education (Cyprus) Limited – Limassol**; Bank of Cyprus / Makedonitissa (0140); счёт 357018995560; **IBAN CY64 0020 0195 0000 3570 1899 5560**; SWIFT/BIC BCYPCY2N; валюта EUR. **Всегда указывайте имя ученика и класс**. Комиссии за перевод несёт отправитель. (Отдельный счёт автобусной компании: [[09 Transport (School Bus)]].)

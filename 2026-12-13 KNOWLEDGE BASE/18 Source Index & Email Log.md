@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-07
+updated: 2026-12-13
 tags: [knowledge-base, index, sources]
 ---
 # 18 · Индекс источников и лог писем
@@ -159,6 +159,7 @@ tags: [knowledge-base, index, sources]
 | [[Messages/edu portal/attachments/Taking control peacefully.docx\|Taking control peacefully.docx]] | [[14 Subject Log (Edu Portal Messages)]] §1 |
 | [[Messages/edu portal/attachments/Y1 ENGLISH LANGUAGE EXAM SYLLABUS.docx\|Y1 ENGLISH LANGUAGE EXAM SYLLABUS.docx]] | [[04 Timetable, Tests & Assessment (Year 1B)]] §3а (English, экзамен 11 дек) |
 | [[Messages/edu portal/attachments/revision for exams y1.docx\|revision for exams y1.docx]] | [[04 Timetable, Tests & Assessment (Year 1B)]] §3а (English) |
+| [[Messages/edu portal/attachments/Y1 exam revision key.pdf\|Y1 exam revision key.pdf]] | [[14 Subject Log (Edu Portal Messages)]] §6д (ключ к revision по Literature, 9 дек) |
 | [[Messages/edu portal/attachments/Y1 ENGLISH LITERATURE EXAM SYLLABUS.pdf\|Y1 ENGLISH LITERATURE EXAM SYLLABUS.pdf]] | [[14 Subject Log (Edu Portal Messages)]] §6д (Literature, экзамен 11 дек) |
 | [[Messages/edu portal/attachments/Y1 Literature Exam Revision.pdf\|Y1 Literature Exam Revision.pdf]] | [[14 Subject Log (Edu Portal Messages)]] §6д |
 | [[Messages/edu portal/attachments/chapter 5.pdf\|chapter 5.pdf]] | [[14 Subject Log (Edu Portal Messages)]] §6д |
